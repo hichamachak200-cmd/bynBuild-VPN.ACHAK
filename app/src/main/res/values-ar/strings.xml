@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ACHAK VPN PRO 2027</string>
+    <string name="home_title">ACHAK VPN PRO 2027</string>
+    <string name="status_disconnected">غير متصل</string>
+    <string name="status_connecting">جارٍ الاتصال…</string>
+    <string name="status_connected">متصل</string>
+    <string name="status_error">خطأ</string>
+    <string name="err_permission">تم رفض إذن VPN</string>
+    <string name="err_engine_missing">محرك النفق غير مضمّن في هذه النسخة بعد</string>
+    <string name="connect">اتصال</string>
+    <string name="disconnect">قطع الاتصال</string>
+    <string name="open_file_manager">مدير الملفات</string>
+    <string name="back">رجوع</string>
+    <string name="up">أعلى</string>
+    <string name="name_hint">الاسم</string>
+    <string name="create_file">ملف جديد</string>
+    <string name="create_folder">مجلد جديد</string>
+    <string name="delete">حذف</string>
+    <string name="save">حفظ</string>
+    <string name="saved">تم الحفظ</string>
+    <string name="files_empty">هذا المجلد فارغ</string>
+</resources>

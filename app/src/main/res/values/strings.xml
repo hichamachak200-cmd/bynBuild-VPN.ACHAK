@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ACHAK VPN PRO 2027</string>
+    <string name="home_title">ACHAK VPN PRO 2027</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_error">Error</string>
+    <string name="err_permission">VPN permission was denied</string>
+    <string name="err_engine_missing">No tunnel engine is bundled in this build yet</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="open_file_manager">File Manager</string>
+    <string name="back">Back</string>
+    <string name="up">Up</string>
+    <string name="name_hint">Name</string>
+    <string name="create_file">New file</string>
+    <string name="create_folder">New folder</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="saved">Saved</string>
+    <string name="files_empty">This folder is empty</string>
+</resources>
